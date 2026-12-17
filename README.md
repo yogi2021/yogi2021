@@ -6,12 +6,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=140&lines=Building+scalable+backend+systems...;Java+%7C+Python+%7C+SQL+%7C+JavaScript;Turning+ideas+into+CRUD+applications;Exploring+AI-powered+web+apps" alt="Typing SVG" />
 
+
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-yogi2021-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yogi2021)
 [![Email](https://img.shields.io/badge/Email-yp628256%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yp628256@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
 ![Location](https://img.shields.io/badge/Location-Pune%2C%20India-informational?style=for-the-badge&logo=googlemaps&logoColor=white)
+
 
 </div>
 
@@ -37,6 +39,7 @@ fun_fact: "I debug faster with a cup of chai ☕"
 - 🚀 Built a **multi-AI chatbot** and a **CRUD-based School Management System**
 - 🌱 Seeking an **entry-level Software Engineer** role in backend/full-stack development
 - 🥇 1st Prize — **Code Inferno** Coding Competition, ITM College, Nanded
+
 
 <br/>
 
